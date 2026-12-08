@@ -27,6 +27,10 @@ Amble updates itself. You don't need to download new versions by hand.
 
 Open Amble and follow the setup prompts for your coding agent and projects.
 
+## FAQ
+
+Answers to common questions, including for game developers: [Amble-Preview-FAQ.pdf](Amble-Preview-FAQ.pdf).
+
 ## Reporting problems
 
 [Open an issue](../../issues/new/choose) on this repository. Issues are public. Leave out code, credentials and other private information.
