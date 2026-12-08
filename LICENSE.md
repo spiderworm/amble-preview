@@ -25,7 +25,7 @@ You may not:
 
 ## 4. Privacy
 
-See [PRIVACY.md](PRIVACY.md) for information about the current preview.
+Amble sends no usage data today. If that changes, this page will say so first, with a way to turn it off.
 
 ## 5. No warranty
 

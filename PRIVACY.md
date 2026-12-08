@@ -4,7 +4,7 @@ This page covers the Amble public preview.
 
 ## Usage telemetry
 
-The current preview does not send usage telemetry.
+Amble sends no usage data today. If that changes, this page will say so first, with a way to turn it off.
 
 ## Problem reports
 
